@@ -1,0 +1,2 @@
+# disparadorwhatsapp
+disparador
